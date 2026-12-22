@@ -1,0 +1,19 @@
+
+name: Project Report Automation
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'README.md'
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate project report
+        run: |
+          echo "Project Report"
+          echo "Repository: Assignment 3"
+          echo "Automation: Successful"
